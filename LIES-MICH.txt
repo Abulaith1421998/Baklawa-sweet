@@ -1,0 +1,32 @@
+BAKLAWA SWEET – Upload-Paket (Deutsch + Arabisch, SEO)
+=====================================================
+
+SCHRITT 1 – Domain eintragen (einmalig, wichtig für Google)
+  In allen Dateien steht der Platzhalter  https://DEINE-DOMAIN.de
+  Ersetzen Sie ihn durch Ihre echte Adresse, z. B. https://www.baklawa-sweet.de
+  Weg A:  python3 DOMAIN-SETZEN.py https://www.ihre-domain.de
+  Weg B:  Editor mit "In Dateien suchen & ersetzen" (z. B. VS Code, Notepad++):
+          alle .html, .xml, .txt und .webmanifest Dateien durchsuchen.
+
+SCHRITT 2 – Impressum & Datenschutz ausfüllen
+  impressum.html und datenschutz.html öffnen, die gelb markierten [Felder] mit
+  Ihren echten Angaben ersetzen und den gelben Hinweis löschen (in Deutschland Pflicht).
+
+SCHRITT 3 – Hochladen
+  ALLES aus diesem Ordner (inkl. der versteckten Datei .htaccess) in das
+  Hauptverzeichnis Ihres Webspace hochladen (meist "public_html" oder "htdocs"),
+  so dass index.html direkt dort liegt. Der Ordner "ar" bleibt ein Unterordner.
+  Danach: HTTPS (SSL) beim Hoster aktivieren.
+
+SCHRITT 4 – Google (sorgt dafür, dass man Sie findet)
+  1. https://search.google.com/search-console  -> Property hinzufügen (Domain)
+  2. Unter "Sitemaps" eintragen:  sitemap.xml
+  3. Unter "URL-Prüfung" die Startseite /en/ und /ar/ eingeben -> "Indexierung beantragen"
+  4. Wichtigster Hebel für "Süßigkeiten in Aachen": ein kostenloses
+     Google-Unternehmensprofil (business.google.com) mit Adresse, Telefon,
+     Fotos und Öffnungszeiten anlegen und die Website-Adresse eintragen.
+
+Struktur
+  /  Deutsch   /en/  Englisch   /ar/  Arabisch (jede Sprache hat eine eigene URL)
+  sitemap.xml, robots.txt, site.webmanifest, favicon.ico/.svg/.png, apple-touch-icon.png
+  assets/ (Design, Schriften, Skript)  img/ (Fotos)  404.html  .htaccess
