@@ -1,27 +1,12 @@
-BAKLAWA SWEET – Upload-Paket (Deutsch, Englisch, Arabisch)
-===========================================================
-Hauptadresse (Canonical): https://baklawa-sweet.de
-  /  Deutsch      /en/  Englisch      /ar/  Arabisch
+BAKLAWA SWEET – Projekt für GitHub + Vercel
+============================================
+Hauptadresse: https://baklawa-sweet.de   (/  Deutsch, /en/ Englisch, /ar/ Arabisch)
 
-SCHRITT 1 – Impressum ausfüllen
-  impressum.html öffnen, die 2 gelb markierten [Felder] (Name, E-Mail) ersetzen,
-  den gelben Hinweis löschen. (Pflicht in Deutschland.)
-
-SCHRITT 2 – Hochladen
-  ALLES aus diesem Ordner (auch die versteckte Datei .htaccess) in das
-  Hauptverzeichnis der Domain baklawa-sweet.de hochladen, so dass index.html
-  direkt dort liegt. Danach HTTPS (SSL) beim Hoster aktivieren.
-
-SCHRITT 3 – Weiterleitung der anderen Domains
-  .com, .info, .store (und www) müssen per 301-Weiterleitung (dauerhaft)
-  auf https://baklawa-sweet.de zeigen - beim Domain-Anbieter einstellen,
-  nicht "temporär"/302. Sobald HTTPS überall läuft, in .htaccess die # vor dem
-  Block "Nur EINE Adresse ..." entfernen.
-
-SCHRITT 4 – Google Search Console (https://search.google.com/search-console)
-  Nur EINE Property anlegen: baklawa-sweet.de (Typ "Domain", per DNS bestätigen).
-  Sitemap eintragen:  sitemap.xml   (= https://baklawa-sweet.de/sitemap.xml)
-  Die anderen Domains NICHT einzeln einreichen.
-  URL-Prüfung: /, /en/ und /ar/ eingeben -> "Indexierung beantragen".
-  Zusätzlich: kostenloses Google-Unternehmensprofil (business.google.com)
-  mit Website-Adresse https://baklawa-sweet.de anlegen.
+1. GitHub: den INHALT dieses Ordners (index.html, ar/, en/, assets/, img/, vercel.json ...) direkt ins
+   Stammverzeichnis des Repos legen (nicht den Ordner selbst und nicht die ZIP-Datei).
+2. Vercel: Framework Preset "Other", Build Command leer, Output Directory leer.
+3. Vercel -> Settings -> Domains: baklawa-sweet.de als Hauptdomain; .com/.info/.store hinzufügen und auf
+   "Redirect to baklawa-sweet.de" (permanent) stellen.
+4. impressum.html: die 2 gelben [Felder] (Name, E-Mail) ersetzen, gelben Hinweis löschen.
+5. Google Search Console: nur Property "baklawa-sweet.de" (Domain), Sitemap: sitemap.xml
+6. Google Unternehmensprofil mit https://baklawa-sweet.de anlegen.
